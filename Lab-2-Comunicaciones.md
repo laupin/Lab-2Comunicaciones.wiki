@@ -33,7 +33,7 @@ principales características
 
 A pesar de la gran variedad de soluciones alternativas que existen actualmente, la tecnología RS-485 sigue siendo la base de muchas redes de comunicación. Las principales ventajas de la interfaz RS-485 son:
 
-+intercambio de datos bidireccional a través de un par de hilos trenzados;
++ intercambio de datos bidireccional a través de un par de hilos trenzados;
 +admite varios transceptores conectados a la misma línea, es decir, permite crear una red;
 + gran longitud de la línea de comunicación;
 +alta velocidad de transmisión.
