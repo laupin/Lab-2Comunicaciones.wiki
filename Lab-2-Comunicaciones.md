@@ -50,6 +50,9 @@ La recepción o transmisión de datos exige dos hilos de señal equivalentes. Lo
 Multipunto
 La línea de comunicación RS-485 puede funcionar con varios receptores y transceptores conectados. Es decir, se puede conectar un transmisor y varios receptores simultáneamente a la línea de comunicación. Todos los otros transmisores que precisen conectarse deberán esperar hasta que la línea de comunicación esté disponible para la transmisión de datos.
 
+RS485 vs RS232: Comparación de los protocolos de comunicación serie
+Los protocolos de comunicación serie RS485 y RS232 se utilizan desde hace más de 50 años y siguen siendo muy utilizados en las empresas y la industria. La ampliación de las capacidades del estándar RS232 fue determinante para el desarrollo del protocolo RS485. La siguiente tabla ofrece una visión general de los dos estándares.
+
 ![image](https://user-images.githubusercontent.com/111610135/188233789-71a81b4b-2aff-4955-a8f7-6e140a5c1e9d.png)
 
 
