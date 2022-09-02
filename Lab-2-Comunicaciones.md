@@ -18,4 +18,42 @@ Conceptos
 
 RS485 es un estándar de comunicaciones muy utilizado en aplicaciones de adquisición y control de datos. Una de sus principales ventajas es que permite incluir varios dispositivos RS485 en el mismo bus, lo que hace posible que varios nodos se conecten entre sí.  
 
+La conexión serie EIA-485 es realizada utilizando un cable de dos o tres hilos: un hilo de datos, un hilo con datos invertidos a menudo, un hilo cero (tierra, 0 V). De este modo, los transmisores y los receptores intercambian los datos a través de un cable de par trenzado de hilos rígidos de 22 o 24 AWG.
+
+¿Hasta qué distancia se puede utilizar el RS485?
+
+Las redes de comunicación construidas con la interfaz RS-485 se componen de transceptores conectados por un par trenzado (dos hilos trenzados). La principal función de la interfaz RS-485 es la transmisión de datos diferencial (equilibrada). Esto significa que la señal se transmite a través de dos hilos. Con ello, un hilo del par transmite la señal original y el otro su copia inversa.
+
+¿Qué es el protocolo de comunicación RS485?
+
+Cuando la línea de comunicación RS485 está preparada para funcionar a nivel físico, hay que pensar en el protocolo de transferencia de datos: es decir, es necesario que los dispositivos del sistema establezcan un formato común para la transmisión de los paquetes de datos.
+
+Comunicación RS-485: 
+principales características
+
+A pesar de la gran variedad de soluciones alternativas que existen actualmente, la tecnología RS-485 sigue siendo la base de muchas redes de comunicación. Las principales ventajas de la interfaz RS-485 son:
+
++intercambio de datos bidireccional a través de un par de hilos trenzados;
++admite varios transceptores conectados a la misma línea, es decir, permite crear una red;
++ gran longitud de la línea de comunicación;
++alta velocidad de transmisión.
+
+
+Veamos ahora las principales características de la comunicación RS-485:
+
+Transmisión de datos bidireccional semidúplex
+El flujo de datos serie puede ser transportado en una única dirección, la transferencia de datos hacia el otro lado requiere la utilización de un transceptor. Un transceptor (comúnmente llamado 'controlador') es un dispositivo o un circuito eléctrico que forma una señal física en el lado del transmisor.
+
+Canal de comunicación simétrico
+La recepción o transmisión de datos exige dos hilos de señal equivalentes. Los hilos se utilizan para transmitir información en ambas direcciones (alternativamente). Gracias a un cable de par trenzado, el canal simétrico aumenta significativamente la estabilidad de la señal y elimina la radiación electromagnética generada por la señal útil.
+
+Multipunto
+La línea de comunicación RS-485 puede funcionar con varios receptores y transceptores conectados. Es decir, se puede conectar un transmisor y varios receptores simultáneamente a la línea de comunicación. Todos los otros transmisores que precisen conectarse deberán esperar hasta que la línea de comunicación esté disponible para la transmisión de datos.
+
+![image](https://user-images.githubusercontent.com/111610135/188233789-71a81b4b-2aff-4955-a8f7-6e140a5c1e9d.png)
+
+
+
+
+
 
