@@ -1,9 +1,10 @@
 LABORATORIO DE COMUNICACIONES 2
+
 grupo
 
 Edgar Delgadillo, Laura Pineda, Juan Vargas, Sebastián Pérez.
 
-
+******************************************************************************************
 El siguiente esquema representa un Arduino Maestro que muestre la respuesta de la resistencia por medio del Adc del Arduino donde se comunique por bluetooth y mediante de una interfaz grafica se refleje el comportamiento de la resistencia shunt, a la vez se comunicara con otro Arduino esclavo mediante el protocolo de RS485, en el Arduino Uno esclavo se mantendrá una comunicación con el I2c que también reflejara el comportamiento de los datos en la Display. 
    
 
