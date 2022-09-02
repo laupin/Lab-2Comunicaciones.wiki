@@ -4,3 +4,6 @@ El siguiente esquema representa un Arduino Maestro que muestre la respuesta de l
    
 
 ![WhatsApp Image 2022-09-02 at 12 55 38](https://user-images.githubusercontent.com/111610135/188218041-26299696-52fe-4544-8803-eab7500328f9.jpeg)
+
+.
+Como se puede observar en la siguientes imágenes los siguientes datos desde 3v el motor se encuentra a 0.25mA, midiendo con la resistencia en serie tenemos 0.19mA y a la vez se calcula la tensión del sistema, manteniendo un valor de 0.19mA*2.2Ohm dando un resultado de 0.418V  
