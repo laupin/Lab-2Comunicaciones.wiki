@@ -86,6 +86,7 @@ tipo UART, varios puertos tipo I2C, SPI y otros.
 
 ************************************************************************************************
 DESARROLLO DE LA PRACTICA
+
 En primer lugar se ilustro el siguiente esquema que representa un Arduino Maestro conectado al protocolo de comunicación RS485 y otro Arduino Esclavo.
 Para ello, se utilizara el modulo Adc del Arduino Maestro para representar el comportamiento que tiene un motor dc y en seria una resistencia de tiza para poder ilustrar este comportamiento mediante una interfaz lograr ilustrar valores y graficas de la respuesta obtenida, todo esto por medio de Bluetooth y en el Caso del Arduino Esclavo se hará uso del I2c para mostrar los datos en una LCD.
    
