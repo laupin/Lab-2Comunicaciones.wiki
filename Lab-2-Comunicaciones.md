@@ -32,6 +32,7 @@ Para lograr entender el objetivo de esta practica debemos definir algunos concep
 RS485 es un estándar de comunicaciones muy utilizado en aplicaciones de adquisición y control de datos. Una de sus principales ventajas es que permite incluir varios dispositivos RS485 en el mismo bus, lo que hace posible que varios nodos se conecten entre sí.  
 
 La conexión serie EIA-485 es realizada utilizando un cable de dos o tres hilos: un hilo de datos, un hilo con datos invertidos a menudo, un hilo cero (tierra, 0 V). De este modo, los transmisores y los receptores intercambian los datos a través de un cable de par trenzado de hilos rígidos de 22 o 24 AWG.
+![image](https://user-images.githubusercontent.com/111610135/189241771-7bd705ed-6e41-428b-b6ed-b9eb9ccb1abb.png)
 
 ¿Hasta qué distancia se puede utilizar el RS485?
 
