@@ -68,14 +68,32 @@ Los protocolos de comunicación serie RS485 y RS232 se utilizan desde hace más 
 
 ![image](https://user-images.githubusercontent.com/111610135/188233789-71a81b4b-2aff-4955-a8f7-6e140a5c1e9d.png)
 
+********************************************************************************************
+PROCEDIMIENTO:
+- Realizar la conectividad de los dispositivos que se muestran en la figura con el propósito de poder comunicar cada uno de los terminales, utilizando los diferentes protocolos propuestos. En el computador, se de hacer una interfaz que muestre de manera numérica y gráfica, cada una de las variables que se encuentran conectados al respectivo esclavo. Para esto utilice el compilador Python.
+- Se debe mostrar en el osciloscopio las tramas de los diferentes protocolos, si se hace en simulación.
+- Para la práctica se deben utilizar máximo 2 sistemas embebidos.
+- La práctica puede ser realizada a través de la simulación, utilizando herramientas como Proteus.
+- Se debe hacer un análisis de las de señales y las tramas que se manejan en cada protocolo. Mostrando la distancia máxima que maneja cada protocolo.
+- Los protocolos que no se puedan implementar en físico o en simulación, basta con hacer un análisis de su funcionamiento en el informe y sustentarlo el día de la entrega.
+- Explicar con detalle el tipo de medio de comunicación que puede ser utilizado para cada uno de los protocolos.
+- En la figura 1, se muestra una conexión general de los dispositivos, sin embargo, el grupo de trabajo, debe realizar una propuesta, para hacer
+esto, utilizando solo un sistema embebido o un máximo de dos. Tenga en cuenta que un sistema embebido, tiene en su arquitectura, varios puertos
+tipo UART, varios puertos tipo I2C, SPI y otros.
+![image](https://user-images.githubusercontent.com/111610135/189240902-a743ce27-8e30-41cb-822d-d3f48fa58b36.png)
 
-El siguiente esquema representa un Arduino Maestro que muestre la respuesta de la resistencia por medio del Adc del Arduino donde se comunique por bluetooth y mediante de una interfaz grafica se refleje el comportamiento de la resistencia shunt, a la vez se comunicará con otro Arduino esclavo mediante el protocolo de RS485, en el Arduino Uno esclavo se mantendrá una comunicación con el I2c que también reflejara el comportamiento de los datos en la Display. 
+
+************************************************************************************************
+DESARROLLO DE LA PRACTICA
+En primer lugar se ilustro el siguiente esquema que representa un Arduino Maestro conectado al protocolo de comunicación RS485 y otro Arduino Esclavo.
+Para ello, se utilizara el modulo Adc del Arduino Maestro para representar el comportamiento que tiene un motor dc y en seria una resistencia de tiza para poder ilustrar este comportamiento mediante una interfaz lograr ilustrar valores y graficas de la respuesta obtenida, todo esto por medio de Bluetooth y en el Caso del Arduino Esclavo se hará uso del I2c para mostrar los datos en una LCD.
    
-
 ![WhatsApp Image 2022-09-02 at 12 55 38](https://user-images.githubusercontent.com/111610135/188218041-26299696-52fe-4544-8803-eab7500328f9.jpeg)
 
-.
-Como se puede observar en la siguientes imágenes los siguientes datos desde 3v el motor se encuentra a 0.25mA, midiendo con la resistencia en serie tenemos 0.19mA y a la vez se calcula la tensión del sistema, manteniendo un valor de 0.19mA*2.2Ohm dando un resultado de 0.418V
+
+Como se puede observar en la siguientes imágenes: los datos desde 3v el motor se encuentra a 0.25mA, midiendo con la resistencia en serie tenemos 0.19mA y a la vez se calcula la tensión del sistema, manteniendo un valor de 0.19mA*2.2Ohm dando un resultado de 0.418V.
+![image](https://user-images.githubusercontent.com/111610135/189241649-d2950fa4-7c5d-45cb-996b-8af333795ed1.png)
+
 
 
 
