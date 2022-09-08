@@ -94,7 +94,8 @@ Para ello, se utilizara el modulo Adc del Arduino Maestro para representar el co
 
 
 Como se puede observar en la siguientes imágenes: los datos desde 3v el motor se encuentra a 0.25mA, midiendo con la resistencia en serie tenemos 0.19mA y a la vez se calcula la tensión del sistema, manteniendo un valor de 0.19mA*2.2Ohm dando un resultado de 0.418V.
-![image](https://user-images.githubusercontent.com/111610135/189241649-d2950fa4-7c5d-45cb-996b-8af333795ed1.png)
+![image](https://user-images.githubusercontent.com/111610135/189242033-ef8ae873-d238-4ed2-8dd4-b76316bab37e.png)
+
 
 
 
