@@ -5,16 +5,29 @@ grupo
 Edgar Delgadillo, Laura Pineda, Juan Vargas, Sebastián Pérez.
 
 ******************************************************************************************
-El siguiente esquema representa un Arduino Maestro que muestre la respuesta de la resistencia por medio del Adc del Arduino donde se comunique por bluetooth y mediante de una interfaz grafica se refleje el comportamiento de la resistencia shunt, a la vez se comunicará con otro Arduino esclavo mediante el protocolo de RS485, en el Arduino Uno esclavo se mantendrá una comunicación con el I2c que también reflejara el comportamiento de los datos en la Display. 
-   
+Resumen - Para este informe, se realizó un programa donde se logró configurar la comunicación entre un Arduino Maestro y otro Arduino Esclavo mediante el protocolo de comunicación RS845, donde se interactúa con un motor dc y una resistencia tiza en serie, lo que se busca es reflejar el comportamiento de estos componentes por medio del ADC del Arduino Maestro, donde se logre graficar por medio de una interfaz su comportamiento todo esto por medio de Bluetooth, dando clic a la pantalla del computador y este fuera capaz de permitir la lectura continua del valor de la variable de acuerdo al botón seleccionado en conjunto el Arduino esclavo se 
+ transmitan también los datos haciendo uso de la comunicación con el I2c ilustrando en el display la información. 
 
-![WhatsApp Image 2022-09-02 at 12 55 38](https://user-images.githubusercontent.com/111610135/188218041-26299696-52fe-4544-8803-eab7500328f9.jpeg)
+Palabras clave - Arduino, Comunicación, Bluetooth, maestro, esclavo, transmisión de datos, Portátil y procesamiento de información.
 
-.
-Como se puede observar en la siguientes imágenes los siguientes datos desde 3v el motor se encuentra a 0.25mA, midiendo con la resistencia en serie tenemos 0.19mA y a la vez se calcula la tensión del sistema, manteniendo un valor de 0.19mA*2.2Ohm dando un resultado de 0.418V
+Abstract: For this report, a program was made where it was possible to configure the communication between an Arduino Master and another Arduino Slave through the RS845 communication protocol, where it interacts with a dc motor and a chalk resistor in series, what is sought is to reflect the behavior of these components through the ADC of the Arduino Master, where it is possible to plot through an interface their behavior all this through Bluetooth, clicking on the computer screen and this was able to allow the continuous reading of the value of the variable according to the selected button together the Arduino slave also transmit the data using a Bluetooth interface. 
+ The data is also transmitted using the communication with the I2c illustrating the information on the display. 
 
+Keywords - Arduino, Communication, Bluetooth, master, slave, data transmission, Portable and information processing.
 
-Conceptos
+*************************************************************************
+
+INTRODUCCION: Se presentan en diversos protocolos de comunicación por ejemplo, existen muchos protocolos al establecer una conexión a internet y según el tipo que se necesita establecer, dichos protocolos van a variar. Además, la comunicación a internet no es el único tipo de comunicación cuando hablamos de transmisión de datos e intercambio de mensajes en redes. En todos los casos, los protocolos de red definen las características de la conexión. A diario usamos los diferentes tipos de protocolos de comunicación para la transmisión de datos, desde enviar un correo hasta escuchar música online.
+********************************************************************************
+
+Objetivos:
+- Conocer el funcionamiento y aplicaciones de buses de campo
+- Calcular pérdidas en diferentes medios de transmisión
+- Diseñar protocolos de comunicación a nivel de campo
+
+**********************************************************************************
+MARCO TEORICO:
+Para lograr entender el objetivo de esta practica debemos definir algunos conceptos antes de seguir con el cumplimiento de cada requisito propuesto por la guía:
 
 RS485 es un estándar de comunicaciones muy utilizado en aplicaciones de adquisición y control de datos. Una de sus principales ventajas es que permite incluir varios dispositivos RS485 en el mismo bus, lo que hace posible que varios nodos se conecten entre sí.  
 
@@ -56,7 +69,13 @@ Los protocolos de comunicación serie RS485 y RS232 se utilizan desde hace más 
 ![image](https://user-images.githubusercontent.com/111610135/188233789-71a81b4b-2aff-4955-a8f7-6e140a5c1e9d.png)
 
 
+El siguiente esquema representa un Arduino Maestro que muestre la respuesta de la resistencia por medio del Adc del Arduino donde se comunique por bluetooth y mediante de una interfaz grafica se refleje el comportamiento de la resistencia shunt, a la vez se comunicará con otro Arduino esclavo mediante el protocolo de RS485, en el Arduino Uno esclavo se mantendrá una comunicación con el I2c que también reflejara el comportamiento de los datos en la Display. 
+   
 
+![WhatsApp Image 2022-09-02 at 12 55 38](https://user-images.githubusercontent.com/111610135/188218041-26299696-52fe-4544-8803-eab7500328f9.jpeg)
+
+.
+Como se puede observar en la siguientes imágenes los siguientes datos desde 3v el motor se encuentra a 0.25mA, midiendo con la resistencia en serie tenemos 0.19mA y a la vez se calcula la tensión del sistema, manteniendo un valor de 0.19mA*2.2Ohm dando un resultado de 0.418V
 
 
 
