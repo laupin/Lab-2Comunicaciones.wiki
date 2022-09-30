@@ -135,6 +135,14 @@ Como se puede observar en la siguientes imágenes: los datos desde 3 v el motor 
 
 Luego de determinar los parámetros a los que se debe encontrar el motor y la resistencia, se inicia a hacer la programación del esquema mostrado anteriormente para la comunicación con el protocolo RS485 y los dos Arduinos. Para después ir a hacer las conexiones correctas para que el montaje funcione correctamente.  
 
+************************************************************************************************
+CONCLUSIONES:
+- Nos dimos cuenta que el RS485 admite varios transceptores conectados a la misma linea, es decir, permite crear una red.
+- Este protocolo de comunicacion permite el intercambio de datos bidireccional a traves de un par de hilos trenzados.
+- Observamos que este protocolo maneja una gran longitud de linea de comunicacion y alta velocidad de transmision.
+- Se logra implementar la comunicacion con el protocolo RS485 mediante el arduino y un modulo de bluetooth removiendo el motor dc y en serie a la resistencia, la parte del modulo bluetooth fue un gran reto, ya que se implemento una interfaz grafica en App Inventor conectando el Bluetooth en conjunto al reconocimiento con el programa de Arduino, de alli se identifica la programacion de bloques mediante la interfaz de app donde se envia un dato int y este se reconoce en el programa del servomotor cumpliendo con la lectura del valor entero y logrando la conversion de entero a grados donde se cumple mover el servomotor.
+
+-
 
 
 
