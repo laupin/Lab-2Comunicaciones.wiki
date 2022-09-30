@@ -142,7 +142,6 @@ CONCLUSIONES:
 - Observamos que este protocolo maneja una gran longitud de linea de comunicacion y alta velocidad de transmision.
 - Se logra implementar la comunicacion con el protocolo RS485 mediante el arduino y un modulo de bluetooth removiendo el motor dc y en serie a la resistencia, la parte del modulo bluetooth fue un gran reto, ya que se implemento una interfaz grafica en App Inventor conectando el Bluetooth en conjunto al reconocimiento con el programa de Arduino, de alli se identifica la programacion de bloques mediante la interfaz de app donde se envia un dato int y este se reconoce en el programa del servomotor cumpliendo con la lectura del valor entero y logrando la conversion de entero a grados donde se cumple mover el servomotor.
 
--
 
 
 
